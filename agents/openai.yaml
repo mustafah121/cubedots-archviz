@@ -1,0 +1,4 @@
+interface:
+  display_name: "CubeDots Archviz Studio"
+  short_description: "Direct, refine and audit architectural render campaigns"
+  default_prompt: "Use $cubedots-archviz to review my latest exterior renders and refine the most important shot."
